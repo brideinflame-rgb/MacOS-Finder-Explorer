@@ -7443,10 +7443,6 @@ HICON CreateFolderIcon(int size, WCHAR glyph = 0, Kind kind = Kind::Folder) {
     return icon;
 }
 
-// Windows' folder icons: imageres.dll's folder (id 3) and special folders
-// (by id, as their desktop.ini files name them), and shell32.dll's closed
-// and open folders (index 3 and 4, ids 4 and 5). `glyph`: the symbol of a
-// special folder.
 // The zip file icon: read from the .zip type's default icon when the mod
 // loads, when it's Windows' own (zipfldr.dll or imageres.dll), not an
 // archiver's.
@@ -7477,6 +7473,11 @@ void FindZipIcon() {
     }
 }
 
+// Windows' folder icons: imageres.dll's folder (id 3) and special folders
+// (by id, as their desktop.ini files name them), and shell32.dll's closed
+// and open folders (index 3 and 4, ids 4 and 5). `glyph`: the symbol of a
+// special folder.
+// The zip file icon too, as `kind`.
 bool IsFolderIcon(LPCWSTR fileName, int index, WCHAR* glyph, Kind* kind) {
     *glyph = 0;
     *kind = Kind::Folder;
