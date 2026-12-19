@@ -58,9 +58,10 @@ Join the Discord server **Windhawk Mods by Thiago**: https://discord.gg/RVXwxDtM
   Choosing a tag every item already has takes it off. Click a tag in the
   sidebar to see its items. Windows has no tags of its own, so each tag is a
   folder of shortcuts in the mod's own storage folder, which Windhawk
-  deletes with the mod; a tag doesn't follow an item that is moved or
-  renamed afterwards. If you use the separate
-  Explorer Tags mod, turn it off, since both add a Tags submenu.
+  deletes with the mod. Each Windows account has its own tags, but other
+  accounts on the PC can open that folder, so tags aren't private. A tag
+  doesn't follow an item that is moved or renamed afterwards. If you use the
+  separate Explorer Tags mod, turn it off, since both add a Tags submenu.
 - **Blue folders** - Windows' yellow folder icon is replaced by a blue folder
   in the Finder's style, drawn by the mod (no icon pack needed). Desktop,
   Documents, Downloads, Music, Pictures and Videos get the blue folder with
@@ -208,8 +209,10 @@ Entre no servidor do Discord **Windhawk Mods by Thiago**: https://discord.gg/RVX
   têm tira a etiqueta. Clique numa etiqueta da barra lateral para ver os itens
   dela. O Windows não tem etiquetas próprias, então cada etiqueta é uma pasta
   de atalhos na pasta do próprio mod no Windhawk, que o Windhawk apaga junto
-  com o mod; a etiqueta não acompanha um item movido ou renomeado depois. Se você usa o mod Explorer Tags separado,
-  desative-o, porque os dois põem um submenu Etiquetas.
+  com o mod. Cada conta do Windows tem as suas etiquetas, mas outras contas do
+  PC podem abrir essa pasta, então as etiquetas não são privadas. A etiqueta
+  não acompanha um item movido ou renomeado depois. Se você usa o mod Explorer
+  Tags separado, desative-o, porque os dois põem um submenu Etiquetas.
 - **Pastas azuis** - o ícone amarelo de pasta do Windows vira uma pasta azul
   no estilo do Finder, desenhada pelo próprio mod (sem pacote de ícones).
   Mesa, Documentos, Downloads, Músicas, Imagens e Vídeos ganham a pasta azul
