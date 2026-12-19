@@ -57,8 +57,9 @@ Join the Discord server **Windhawk Mods by Thiago**: https://discord.gg/RVXwxDtM
   options), or by dropping them on a tag in the sidebar's **Tags** section.
   Choosing a tag every item already has takes it off. Click a tag in the
   sidebar to see its items. Windows has no tags of its own, so each tag is a
-  folder of shortcuts under **Tags** in your user folder; a tag doesn't follow
-  an item that is moved or renamed afterwards. If you use the separate
+  folder of shortcuts in the mod's own storage folder, which Windhawk
+  deletes with the mod; a tag doesn't follow an item that is moved or
+  renamed afterwards. If you use the separate
   Explorer Tags mod, turn it off, since both add a Tags submenu.
 - **Blue folders** - Windows' yellow folder icon is replaced by a blue folder
   in the Finder's style, drawn by the mod (no icon pack needed). Desktop,
@@ -68,12 +69,42 @@ Join the Discord server **Windhawk Mods by Thiago**: https://discord.gg/RVXwxDtM
   in the List view; in the Icons view, a folder that has items keeps
   Windows' own folder. For the whole set of Mac icons there too, use the
   [Resource Redirect](https://windhawk.net/mods/icon-resource-redirect) mod
-  with a macOS icon theme instead. Windows keeps icons in a cache, so some
-  folders may only change after File Explorer restarts. Turn off icon theme
-  mods (such as Resource Redirect) to see the mod's folders, since they
-  replace the same icon.
+  with a macOS icon theme instead. The folders are blue on the desktop too,
+  since it's part of File Explorer. Windows keeps icons in a cache, so some
+  folders may only change after File Explorer restarts; if blue folders stay
+  after the mod is turned off, restart File Explorer (or sign out and back
+  in). Turn off icon theme mods (such as Resource Redirect) to see the mod's
+  folders, since they replace the same icon.
 - **Rounded selections**, Finder row spacing, and two-finger touchpad swipes
   for back and forward.
+
+## How it differs from other mods
+
+MacOS Finder Explorer is part of a series of mods by Thiago Silva that
+rebuild macOS tools on Windows, with Mac OS 27 Finder Bar, Siri Plus
+Launchpad and MacOS Widgets. It isn't a theme: it rebuilds the
+Finder's layout and tools inside File Explorer, with nothing to set up. Code
+from other mods was a starting point, adapted to work as part of the Finder
+rather than as those mods do:
+
+- **Explorer New Look** (DanRotaru), the base: it restyles File Explorer,
+  with settings and themes. This mod replaces the window's layout with the
+  Finder's: the traffic-light buttons, the Finder toolbar and its four views,
+  the folder's name in place of a single tab, the path bar, the Finder status
+  bar with the icon size slider, the Finder sidebar with Cloud Storage and
+  Tags, spring-loaded folders, eject buttons and the Finder shortcuts.
+- **Quick Look** (David Ravelo): the same way of finding Windows' preview
+  handlers, in the Finder's Quick Look window, centered over the window,
+  following the arrow keys, with text, pictures, a details card and Open
+  with.
+- **Explorer Tags** (buedgik): tags are shortcut folders here too, as the
+  Finder's seven colors, in the sidebar, on the toolbar's Tags button and by
+  drag and drop.
+- **Explorer Touchpad Swipe Navigation** (Megz): two-finger swipes for back
+  and forward, as on a Mac's trackpad.
+
+Turning off Quick Look and Explorer Tags is only needed because both would
+add the same shortcut or menu.
 
 ## Finder shortcuts
 
@@ -176,8 +207,8 @@ Entre no servidor do Discord **Windhawk Mods by Thiago**: https://discord.gg/RVX
   **Etiquetas** da barra lateral. Escolher uma etiqueta que todos os itens já
   têm tira a etiqueta. Clique numa etiqueta da barra lateral para ver os itens
   dela. O Windows não tem etiquetas próprias, então cada etiqueta é uma pasta
-  de atalhos em **Tags** na sua pasta de usuário; a etiqueta não acompanha um
-  item movido ou renomeado depois. Se você usa o mod Explorer Tags separado,
+  de atalhos na pasta do próprio mod no Windhawk, que o Windhawk apaga junto
+  com o mod; a etiqueta não acompanha um item movido ou renomeado depois. Se você usa o mod Explorer Tags separado,
   desative-o, porque os dois põem um submenu Etiquetas.
 - **Pastas azuis** - o ícone amarelo de pasta do Windows vira uma pasta azul
   no estilo do Finder, desenhada pelo próprio mod (sem pacote de ícones).
@@ -188,12 +219,43 @@ Entre no servidor do Discord **Windhawk Mods by Thiago**: https://discord.gg/RVX
   itens continua com a pasta do Windows. Para ter todos os ícones do Mac
   também ali, use o mod
   [Resource Redirect](https://windhawk.net/mods/icon-resource-redirect) com
-  um tema de ícones do macOS no lugar. O Windows guarda os ícones em cache,
-  então algumas pastas podem mudar só depois de reiniciar o Explorador.
-  Desative mods de tema de ícones (como o Resource Redirect) para ver as
-  pastas do mod, porque eles trocam o mesmo ícone.
+  um tema de ícones do macOS no lugar. As pastas ficam azuis também na Área
+  de Trabalho, porque ela faz parte do Explorador. O Windows guarda os ícones
+  em cache, então algumas pastas podem mudar só depois de reiniciar o
+  Explorador; se pastas azuis continuarem depois de desligar o mod, reinicie
+  o Explorador (ou saia e entre de novo na sua conta). Desative mods de tema
+  de ícones (como o Resource Redirect) para ver as pastas do mod, porque eles
+  trocam o mesmo ícone.
 - **Seleções arredondadas**, espaçamento de linhas do Finder e gestos de dois
   dedos no touchpad para voltar e avançar.
+
+## Como ele difere de outros mods
+
+O MacOS Finder Explorer faz parte de uma série de mods de Thiago Silva que
+recriam as ferramentas do macOS no Windows, com o Mac OS 27 Finder Bar, o
+Siri Plus Launchpad e o MacOS Widgets. Ele não é um tema: recria o layout e
+as ferramentas do Finder dentro do Explorador, sem nada para configurar. O
+código de outros mods foi ponto de partida, adaptado para funcionar como
+parte do Finder, e não como nesses mods:
+
+- **Explorer New Look** (DanRotaru), a base: ele muda o visual do
+  Explorador, com configurações e temas. Este mod troca o layout da janela
+  pelo do Finder: os botões coloridos, a barra de ferramentas do Finder e
+  suas quatro visualizações, o nome da pasta no lugar de uma aba única, a
+  barra de caminho, o rodapé do Finder com o controle de tamanho dos ícones,
+  a barra lateral do Finder com Nuvem e Etiquetas, pastas que abrem ao
+  segurar um arquivo, botões de ejetar e os atalhos do Finder.
+- **Quick Look** (David Ravelo): o mesmo jeito de achar as pré-visualizações
+  do Windows, na janela do Quick Look do Finder, no centro da janela,
+  seguindo as setas, com texto, imagens, um cartão de detalhes e Abrir com.
+- **Explorer Tags** (buedgik): aqui as etiquetas também são pastas de
+  atalhos, nas sete cores do Finder, na barra lateral, no botão Etiquetas da
+  barra e arrastando.
+- **Explorer Touchpad Swipe Navigation** (Megz): gestos de dois dedos para
+  voltar e avançar, como no trackpad do Mac.
+
+Desativar o Quick Look e o Explorer Tags só é preciso porque os dois
+poriam o mesmo atalho ou menu.
 
 ## Atalhos do Finder
 
