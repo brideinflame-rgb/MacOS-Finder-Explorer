@@ -73,7 +73,8 @@ Join the Discord server **Windhawk Mods by Thiago**: https://discord.gg/RVXwxDtM
   without a picture of their contents. The icons are Windows' own (see Mac
   icons below).
 - **Plain column headers** - the filter arrows of the columns in List view
-  aren't shown, as the Finder has none. Clicking a column sorts by it.
+  aren't shown, as the Finder has none. Clicking a column sorts by it; the
+  filter menu still opens at the right end of its title.
 - **Rounded selections**, Finder row spacing, and two-finger touchpad swipes
   for back and forward.
 
@@ -144,6 +145,11 @@ used under their MIT licenses:
   how Quick Look finds and starts Windows' preview handlers.
 - **Explorer Tags** by **buedgik** ([GitHub](https://github.com/buedgik)): the
   tag shortcut folders and Tags in the right-click menu.
+
+It also includes code from **Explorer Touchpad Swipe Navigation** by **Megz**
+([GitHub](https://github.com/mmmmegzzzzz)), under the same GPL-3.0 license: the
+two-finger swipes, whose touchpad reading comes from **Three Finger Drag** by
+**rodrigothomazi**.
 
 It also follows, under the same GPL-3.0 license, the
 **[Resource Redirect](https://windhawk.net/mods/icon-resource-redirect)** mod
@@ -234,7 +240,8 @@ Entre no servidor do Discord **Windhawk Mods by Thiago**: https://discord.gg/RVX
   abaixo).
 - **Títulos de coluna simples** - as setas de filtro das colunas da
   visualização Lista não aparecem, porque o Finder não as tem. Clicar numa
-  coluna ordena por ela.
+  coluna ordena por ela; o menu de filtro ainda abre na ponta direita do
+  título.
 - **Seleções arredondadas**, espaçamento de linhas do Finder e gestos de dois
   dedos no touchpad para voltar e avançar.
 
@@ -306,6 +313,11 @@ licenças MIT deles:
   como o Quick Look encontra e inicia as pré-visualizações do Windows.
 - **Explorer Tags** de **buedgik** ([GitHub](https://github.com/buedgik)): as
   pastas de atalhos das etiquetas e Etiquetas no menu do botão direito.
+
+Ele também inclui código do **Explorer Touchpad Swipe Navigation** de **Megz**
+([GitHub](https://github.com/mmmmegzzzzz)), sob a mesma licença GPL-3.0: os
+gestos de dois dedos, cuja leitura do touchpad vem do **Three Finger Drag** de
+**rodrigothomazi**.
 
 Ele também segue, sob a mesma licença GPL-3.0, o mod
 **[Resource Redirect](https://windhawk.net/mods/icon-resource-redirect)** de
