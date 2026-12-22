@@ -1,12 +1,17 @@
 # MacOS Finder Explorer
 
 Turns the **Windows 11 File Explorer** into the **macOS Finder**, as close as
-File Explorer allows, without losing any of its tools. There is nothing to set
-up: the mod has no settings, and light and dark follow Windows.
+File Explorer allows, without losing any of its tools. It's ready to use, and
+light and dark follow Windows. The few settings turn off the **color tags** and
+**Quick Look** (both on by default) and choose the **language** of the mod's
+text, which follows Windows by default: English, Portuguese, Spanish, French,
+German, Italian, Russian, Turkish, Polish, Japanese, Korean, and Simplified and
+Traditional Chinese (other languages show it in English).
 
-> Built from **Explorer Finder Look** (by Thiago Silva), which is based on
-> **[Explorer New Look](https://windhawk.net/mods/explorer-new-look)** by
-> **DanRotaru** (MIT license). Quick Look's preview handlers follow the
+> This mod started from
+> **[Explorer New Look](https://windhawk.net/mods/explorer-new-look)**, created
+> by **[DanRotaru](https://dan13.me)** (MIT license), through **Explorer Finder
+> Look** (by Thiago Silva). Quick Look's preview handlers follow the
 > **Quick Look** mod by **David Ravelo** (MIT license), and the tags follow
 > the **Explorer Tags** mod by **buedgik** (MIT license).
 
@@ -35,56 +40,58 @@ Join the Discord server **Windhawk Mods by Thiago**: https://discord.gg/RVXwxDtM
   - File Explorer has no column view or gallery: **Columns** uses its *List*
     view and **Gallery** its *Extra large icons*.
 - **One tab, no tab row** - with a single tab, the folder's name is shown in
-  its place. Click it for the folder's path, drag it to move the window,
-  double-click it to maximize. The folder's icon shows before the name.
-  The path menu also has **Add to Favorites** (or **Remove from
+  its place. Click it for the folder's path, double-click it to maximize, and
+  drag the empty part of the row to move the window. The folder's icon shows
+  before the name. The path menu also has **Add to Favorites** (or **Remove from
   Favorites**). With two or more tabs, the tabs come back.
 - **Path bar** - the folder you're in and every folder above it, at the
   bottom of the window. Click a folder to go there, middle-click to open it
   in a new window, right-click for its menu.
 - **Finder status bar** - `18 items, 274.2 GB available`, the size of the
   selection (folders included), and an **icon size slider**.
-- **Quick Look** - select a file and press **Space**: it opens in a window
-  over the middle of File Explorer. Pictures show as pictures, PDF and Office
-  files through Windows' own preview, text files as text, and anything else
-  (folders too) as a card with its icon, kind, size and date. The arrow keys
-  move to the next file, **Open with** opens it, double-click the top for full
-  screen, and **Space** or **Esc** closes it. If you use the separate Quick
-  Look mod, turn it off, since both use Space.
-- **Color tags** - the Finder's seven colors (Red, Orange, Yellow, Green,
-  Blue, Purple, Gray). Tag the selected items with the toolbar's **Tags**
-  button, the **Tags** submenu of the classic right-click menu (Show more
-  options), or by dropping them on a tag in the sidebar's **Tags** section.
-  Choosing a tag every item already has takes it off. Click a tag in the
-  sidebar to see its items. Windows has no tags of its own, so each tag is a
-  folder of shortcuts in the mod's own storage folder, which Windhawk
-  deletes with the mod. Each Windows account has its own tags, but other
-  accounts on the PC can open that folder, so tags aren't private. A tag
-  doesn't follow an item that is moved or renamed afterwards. If you use the
-  separate Explorer Tags mod, turn it off, since both add a Tags submenu.
-- **Blue folders** - Windows' yellow folder icon is replaced by a blue folder
-  in the Finder's style, drawn by the mod (no icon pack needed). Desktop,
-  Documents, Downloads, Music, Pictures and Videos get the blue folder with
-  their symbol, zip files a white page with a zipper, and folders show as
-  plain folders, without a picture of their contents. Every folder is blue
-  in the List view; in the Icons view, a folder that has items keeps
-  Windows' own folder. For the whole set of Mac icons there too, use the
-  [Resource Redirect](https://windhawk.net/mods/icon-resource-redirect) mod
-  with a macOS icon theme instead. The folders are blue on the desktop too,
-  since it's part of File Explorer. Windows keeps icons in a cache, so some
-  folders may only change after File Explorer restarts; if blue folders stay
-  after the mod is turned off, restart File Explorer (or sign out and back
-  in). Turn off icon theme mods (such as Resource Redirect) to see the mod's
-  folders, since they replace the same icon.
+- **Quick Look** - select a file and press **Space**: it opens in a window over
+  the middle of File Explorer. Pictures show as pictures, PDF and Office files
+  through Windows' own preview, text files as text, and anything else (folders
+  too) as a card with its icon, kind, size and date. The arrow keys move to the
+  next file, **Open with** opens it, double-click the top for full screen, and
+  **Space** or **Esc** closes it. If you use the separate Quick Look mod or
+  another preview tool on Space, turn one of them off (this one in the mod's
+  settings).
+- **Color tags** - the Finder's seven colors (Red, Orange, Yellow, Green, Blue,
+  Purple, Gray). Tag the selected items with the toolbar's **Tags** button, the
+  **Tags…** item of the classic right-click menu (Show more options), which
+  opens the tags' menu, or by dropping them on a tag in the sidebar's **Tags**
+  section. Choosing a tag every item already has takes it off. Click a tag in
+  the sidebar to see its items. Windows has no tags of its own, so each tag is
+  a folder of shortcuts in the mod's own storage folder, which Windhawk deletes
+  with the mod. Each Windows account has its own tags, in a folder that only
+  that account and the PC's administrators can open. A tag doesn't follow an
+  item that is moved or renamed afterwards. If you use the separate Explorer
+  Tags mod, turn one of them off, since both add Tags to that menu. Turning the
+  tags off in the mod's settings hides them and keeps the ones you have.
+- **Plain folders** - folders show as plain folders, like in the Finder,
+  without a picture of their contents. The icons are Windows' own (see Mac
+  icons below).
+- **Plain column headers** - the filter arrows of the columns in List view
+  aren't shown, as the Finder has none. Clicking a column sorts by it.
 - **Rounded selections**, Finder row spacing, and two-finger touchpad swipes
   for back and forward.
+
+## Mac icons
+
+The mod doesn't change icons: folders, files and drives keep Windows' own.
+For the Finder's icons everywhere (File Explorer, the desktop, the open and
+save dialogs), install the
+[Resource Redirect](https://windhawk.net/mods/icon-resource-redirect) mod
+with a macOS icon theme: it replaces the icons in Windows' own files, so all
+of them change together. Both mods work side by side.
 
 ## How it differs from other mods
 
 MacOS Finder Explorer is part of a series of mods by Thiago Silva that
 rebuild macOS tools on Windows, with Mac OS 27 Finder Bar, Siri Plus
 Launchpad and MacOS Widgets. It isn't a theme: it rebuilds the
-Finder's layout and tools inside File Explorer, with nothing to set up. Code
+Finder's layout and tools inside File Explorer, ready to use. Code
 from other mods was a starting point, adapted to work as part of the Finder
 rather than as those mods do:
 
@@ -104,8 +111,8 @@ rather than as those mods do:
 - **Explorer Touchpad Swipe Navigation** (Megz): two-finger swipes for back
   and forward, as on a Mac's trackpad.
 
-Turning off Quick Look and Explorer Tags is only needed because both would
-add the same shortcut or menu.
+Those two mods and this one would add the same shortcut or menu, so use one of
+each: turn them off, or this mod's Quick Look or tags in its settings.
 
 ## Finder shortcuts
 
@@ -119,6 +126,7 @@ add the same shortcut or menu.
 | **Ctrl+I** | Properties (the Finder's Get Info) |
 | **Ctrl+B** | Show or hide the sidebar |
 | **Space** | Quick Look (Space or Esc closes it) |
+| **Alt+Space** | The window menu (move, size, minimize, maximize, close) |
 
 All of File Explorer's own shortcuts, menus and the right-click menu keep
 working.
@@ -129,12 +137,13 @@ This mod is licensed under the GPL-3.0. It includes code from these mods,
 used under their MIT licenses:
 
 - **[Explorer New Look](https://windhawk.net/mods/explorer-new-look)** by
-  **DanRotaru** ([GitHub](https://github.com/DanRotaru)): the base of this mod,
+  **[DanRotaru](https://dan13.me)**
+  ([GitHub](https://github.com/DanRotaru)): the base of this mod,
   through Explorer Finder Look (by Thiago Silva).
 - **Quick Look** by **David Ravelo** ([GitHub](https://github.com/DavidRaveloU)):
   how Quick Look finds and starts Windows' preview handlers.
 - **Explorer Tags** by **buedgik** ([GitHub](https://github.com/buedgik)): the
-  tag shortcut folders and the right-click Tags submenu.
+  tag shortcut folders and Tags in the right-click menu.
 
 It also follows, under the same GPL-3.0 license, the
 **[Resource Redirect](https://windhawk.net/mods/icon-resource-redirect)** mod
@@ -146,13 +155,18 @@ thumbnails of their contents.
 # MacOS Finder Explorer (Português)
 
 Transforma o **Explorador de Arquivos do Windows 11** no **Finder do macOS**, o
-mais fiel que o Explorador permite, sem perder nenhuma ferramenta dele. Não há
-nada para configurar: o mod não tem configurações, e o claro e o escuro seguem
-o Windows.
+mais fiel que o Explorador permite, sem perder nenhuma ferramenta dele. Vem
+pronto para usar, e o claro e o escuro seguem o Windows. As poucas
+configurações desligam as **etiquetas coloridas** e o **Quick Look** (os dois
+vêm ligados) e escolhem o **idioma** dos textos do mod, que por padrão segue o
+Windows: inglês, português, espanhol, francês, alemão, italiano, russo, turco,
+polonês, japonês, coreano e chinês simplificado e tradicional (nos outros
+idiomas, aparecem em inglês).
 
-> Feito a partir do **Explorer Finder Look** (de Thiago Silva), que se baseia no
-> **[Explorer New Look](https://windhawk.net/mods/explorer-new-look)** de
-> **DanRotaru** (licença MIT). As pré-visualizações do Quick Look seguem o
+> Este mod começou a partir do
+> **[Explorer New Look](https://windhawk.net/mods/explorer-new-look)**, criado
+> por **[DanRotaru](https://dan13.me)** (licença MIT), por meio do **Explorer
+> Finder Look** (de Thiago Silva). As pré-visualizações do Quick Look seguem o
 > mod **Quick Look** de **David Ravelo** (licença MIT), e as etiquetas seguem
 > o mod **Explorer Tags** de **buedgik** (licença MIT).
 
@@ -183,9 +197,9 @@ Entre no servidor do Discord **Windhawk Mods by Thiago**: https://discord.gg/RVX
   - O Explorador não tem colunas nem galeria: **Colunas** usa o modo *Lista*
     e **Galeria** usa *Ícones extra grandes*.
 - **Uma aba, sem barra de abas** - com uma só aba, o nome da pasta aparece no
-  lugar dela. Clique para ver o caminho, arraste para mover a janela, clique
-  duas vezes para maximizar. O ícone da pasta aparece antes do nome. O
-  menu do caminho também tem **Adicionar aos Favoritos** (ou **Remover dos
+  lugar dela. Clique para ver o caminho, clique duas vezes para maximizar e
+  arraste a parte vazia da linha para mover a janela. O ícone da pasta aparece
+  antes do nome. O menu do caminho também tem **Adicionar aos Favoritos** (ou **Remover dos
   Favoritos**). Com duas abas ou mais, as abas voltam.
 - **Barra de caminho** - a pasta em que você está e todas as pastas acima
   dela, na parte de baixo da janela. Clique em uma pasta para ir até ela,
@@ -194,50 +208,51 @@ Entre no servidor do Discord **Windhawk Mods by Thiago**: https://discord.gg/RVX
 - **Rodapé do Finder** - `18 itens, 274,2 GB disponíveis`, o tamanho da
   seleção (pastas incluídas) e um **controle de tamanho dos ícones**.
 - **Quick Look** - selecione um arquivo e aperte **Espaço**: ele abre numa
-  janela no meio do Explorador. Imagens aparecem como imagem, PDF e arquivos
-  do Office pela pré-visualização do próprio Windows, arquivos de texto como
+  janela no meio do Explorador. Imagens aparecem como imagem, PDF e arquivos do
+  Office pela pré-visualização do próprio Windows, arquivos de texto como
   texto, e o resto (pastas também) como um cartão com ícone, tipo, tamanho e
   data. As setas passam para o próximo arquivo, **Abrir com** abre o arquivo,
-  clique duas vezes no topo para tela cheia, e **Espaço** ou **Esc** fecham.
-  Se você usa o mod Quick Look separado, desative-o, porque os dois usam o
-  Espaço.
+  clique duas vezes no topo para tela cheia, e **Espaço** ou **Esc** fecham. Se
+  você usa o mod Quick Look separado ou outro programa de prévia no Espaço,
+  desligue um deles (este, nas configurações do mod).
 - **Etiquetas coloridas** - as sete cores do Finder (Vermelho, Laranja,
   Amarelo, Verde, Azul, Roxo, Cinza). Marque os itens selecionados pelo botão
-  **Etiquetas** da barra, pelo submenu **Etiquetas** do menu clássico do botão
-  direito (Mostrar mais opções), ou soltando os itens numa etiqueta da seção
-  **Etiquetas** da barra lateral. Escolher uma etiqueta que todos os itens já
-  têm tira a etiqueta. Clique numa etiqueta da barra lateral para ver os itens
-  dela. O Windows não tem etiquetas próprias, então cada etiqueta é uma pasta
-  de atalhos na pasta do próprio mod no Windhawk, que o Windhawk apaga junto
-  com o mod. Cada conta do Windows tem as suas etiquetas, mas outras contas do
-  PC podem abrir essa pasta, então as etiquetas não são privadas. A etiqueta
-  não acompanha um item movido ou renomeado depois. Se você usa o mod Explorer
-  Tags separado, desative-o, porque os dois põem um submenu Etiquetas.
-- **Pastas azuis** - o ícone amarelo de pasta do Windows vira uma pasta azul
-  no estilo do Finder, desenhada pelo próprio mod (sem pacote de ícones).
-  Mesa, Documentos, Downloads, Músicas, Imagens e Vídeos ganham a pasta azul
-  com o símbolo delas, os arquivos zip uma folha branca com zíper, e as pastas
-  aparecem lisas, sem a miniatura do que têm dentro. Todas as pastas ficam
-  azuis na visualização em Lista; na visualização em Ícones, uma pasta com
-  itens continua com a pasta do Windows. Para ter todos os ícones do Mac
-  também ali, use o mod
-  [Resource Redirect](https://windhawk.net/mods/icon-resource-redirect) com
-  um tema de ícones do macOS no lugar. As pastas ficam azuis também na Área
-  de Trabalho, porque ela faz parte do Explorador. O Windows guarda os ícones
-  em cache, então algumas pastas podem mudar só depois de reiniciar o
-  Explorador; se pastas azuis continuarem depois de desligar o mod, reinicie
-  o Explorador (ou saia e entre de novo na sua conta). Desative mods de tema
-  de ícones (como o Resource Redirect) para ver as pastas do mod, porque eles
-  trocam o mesmo ícone.
+  **Etiquetas** da barra, pelo item **Etiquetas…** do menu clássico do botão
+  direito (Mostrar mais opções), que abre o menu das etiquetas, ou soltando os
+  itens numa etiqueta da seção **Etiquetas** da barra lateral. Escolher uma
+  etiqueta que todos os itens já têm tira a etiqueta. Clique numa etiqueta da
+  barra lateral para ver os itens dela. O Windows não tem etiquetas próprias,
+  então cada etiqueta é uma pasta de atalhos na pasta do próprio mod no
+  Windhawk, que o Windhawk apaga junto com o mod. Cada conta do Windows tem as
+  suas etiquetas, numa pasta que só ela e os administradores do PC podem
+  abrir. A etiqueta não acompanha um item movido ou
+  renomeado depois. Se você usa o mod Explorer Tags separado, desligue um dos
+  dois, porque ambos põem Etiquetas nesse menu. Desligar as etiquetas nas
+  configurações do mod só as esconde: as que você tem ficam guardadas.
+- **Pastas simples** - as pastas aparecem lisas, como no Finder, sem a
+  miniatura do que têm dentro. Os ícones são os do Windows (veja Ícones do Mac
+  abaixo).
+- **Títulos de coluna simples** - as setas de filtro das colunas da
+  visualização Lista não aparecem, porque o Finder não as tem. Clicar numa
+  coluna ordena por ela.
 - **Seleções arredondadas**, espaçamento de linhas do Finder e gestos de dois
   dedos no touchpad para voltar e avançar.
+
+## Ícones do Mac
+
+O mod não troca ícones: pastas, arquivos e unidades ficam com os do Windows.
+Para ter os ícones do Finder em todo lugar (Explorador, Área de Trabalho e as
+janelas de abrir e salvar), instale o mod
+[Resource Redirect](https://windhawk.net/mods/icon-resource-redirect) com um
+tema de ícones do macOS: ele troca os ícones nos próprios arquivos do
+Windows, então todos mudam juntos. Os dois mods funcionam lado a lado.
 
 ## Como ele difere de outros mods
 
 O MacOS Finder Explorer faz parte de uma série de mods de Thiago Silva que
 recriam as ferramentas do macOS no Windows, com o Mac OS 27 Finder Bar, o
 Siri Plus Launchpad e o MacOS Widgets. Ele não é um tema: recria o layout e
-as ferramentas do Finder dentro do Explorador, sem nada para configurar. O
+as ferramentas do Finder dentro do Explorador, pronto para usar. O
 código de outros mods foi ponto de partida, adaptado para funcionar como
 parte do Finder, e não como nesses mods:
 
@@ -257,8 +272,9 @@ parte do Finder, e não como nesses mods:
 - **Explorer Touchpad Swipe Navigation** (Megz): gestos de dois dedos para
   voltar e avançar, como no trackpad do Mac.
 
-Desativar o Quick Look e o Explorer Tags só é preciso porque os dois
-poriam o mesmo atalho ou menu.
+Esses dois mods e este poriam o mesmo atalho ou menu, então use um de cada:
+desative-os, ou desligue o Quick Look ou as etiquetas nas configurações deste
+mod.
 
 ## Atalhos do Finder
 
@@ -272,6 +288,7 @@ poriam o mesmo atalho ou menu.
 | **Ctrl+I** | Propriedades (o "Obter Informações" do Finder) |
 | **Ctrl+B** | Mostrar ou ocultar a barra lateral |
 | **Espaço** | Quick Look (Espaço ou Esc fecham) |
+| **Alt+Espaço** | Menu da janela (mover, tamanho, minimizar, maximizar, fechar) |
 
 Todos os atalhos, menus e o menu do botão direito do Explorador continuam
 funcionando.
@@ -282,12 +299,13 @@ Este mod usa a licença GPL-3.0. Ele inclui código destes mods, usado sob as
 licenças MIT deles:
 
 - **[Explorer New Look](https://windhawk.net/mods/explorer-new-look)** de
-  **DanRotaru** ([GitHub](https://github.com/DanRotaru)): a base deste mod,
+  **[DanRotaru](https://dan13.me)**
+  ([GitHub](https://github.com/DanRotaru)): a base deste mod,
   por meio do Explorer Finder Look (de Thiago Silva).
 - **Quick Look** de **David Ravelo** ([GitHub](https://github.com/DavidRaveloU)):
   como o Quick Look encontra e inicia as pré-visualizações do Windows.
 - **Explorer Tags** de **buedgik** ([GitHub](https://github.com/buedgik)): as
-  pastas de atalhos das etiquetas e o submenu Etiquetas do botão direito.
+  pastas de atalhos das etiquetas e Etiquetas no menu do botão direito.
 
 Ele também segue, sob a mesma licença GPL-3.0, o mod
 **[Resource Redirect](https://windhawk.net/mods/icon-resource-redirect)** de
